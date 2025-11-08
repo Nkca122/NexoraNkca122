@@ -5,7 +5,7 @@ export default function Layout() {
   return (
     <>
       <Header />
-      <main className="min-h-screen w-screen bg-secondary px-8 lg:px-32">
+      <main className="min-h-screen w-screen bg-secondary px-8 lg:px-32 overflow-x-hidden">
         <Outlet />
       </main>
       <Footer />
