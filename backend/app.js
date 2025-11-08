@@ -4,11 +4,13 @@ require("dotenv").config();
 // Requirements
 const express = require("express");
 const morgan = require("morgan");
+const cors = require("cors");
 
 // Setup
 const app = express();
 app.use(express.json());
 app.use(morgan("dev"));
+app.use(cors());
 
 // utils
 const connectDB = require("./utils/db");
